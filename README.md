@@ -41,14 +41,7 @@ I'm a full-stack developer from 🇮🇩 Indonesia, passionate about building cl
 
 ## 📊 GitHub Stats
 
-<!-- Option 1: streak-stats (reliable, uses demolab hosting) -->
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
-
-<!-- Option 2: GitSkins - stable alternative for stats card -->
-![GitHub Stats](https://gitskins.com/api/stats?username=YOUR_USERNAME&theme=dark)
-
-<!-- Option 3: GitHub Profile Trophy (very stable) -->
-[![Trophy](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+![GitHub Streak](https://streak-stats.demolab.com?user=ssatriya&theme=tokyonight)
 
 ---
 
