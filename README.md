@@ -10,7 +10,6 @@ I'm a full-stack developer from 🇮🇩 Indonesia, passionate about building cl
 ## 🔭 What I'm up to
 
 - 🔭 I'm currently working on a **Student Discipline Management System** built with Laravel & React
-- 🌱 I'm currently learning **Java** and deepening my skills in full-stack development
 - 👯 I'm looking to collaborate on **web applications, open source projects, or anything cool with Laravel, React, or Go**
 - 🤔 I'm looking for help with **landing my first professional developer role**
 - 💬 Ask me about **Laravel, React, TypeScript, PostgreSQL, or video content creation**
